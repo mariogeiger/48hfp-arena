@@ -12,7 +12,7 @@ Cargo workspace: **`shared/`** (types), **`server/`** (actix-web API + SSE), **`
 A site is a folder holding `site.toml`, `data.csv`, `db.json`, `backups/`,
 `banned.txt` and, when it is editable, `edits.jsonl` and `uploads/`. The server
 runs with that folder as its working directory. On rtx-home every site is a
-container of the `geiger` account; `~/git/geiger-server` deploys them
+container of the `geiger` account; `~/git/rtx/geiger` deploys them
 (`./deploy versus` rebuilds and restarts every site).
 
 ### Wiki
