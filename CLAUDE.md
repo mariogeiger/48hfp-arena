@@ -50,7 +50,7 @@ One `versus-server` binary and one `client/dist` serve every site. A site is a
 folder holding `site.toml`, `data.csv`, `db.json`, `backups/` and `banned.txt`;
 the server runs with that folder as its working directory and `SITE_CONFIG`
 naming its `site.toml`; every path in it is relative to that folder. On rtx-home each
-site is a container of the `geiger` account, its folder `~geiger/data/versus/<name>/`,
+site is a container of the `geiger` account, its folder `~geiger/versus-<name>/data/`,
 serving the socket systemd passes it, behind Caddy; see `~/git/rtx/geiger`
 (`./deploy versus` rebuilds and restarts every site).
 
